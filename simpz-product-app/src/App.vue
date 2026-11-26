@@ -1,0 +1,21 @@
+<script setup>
+import TheHeader from './components/TheHeader.vue'
+</script>
+
+<template>
+  <TheHeader></TheHeader>
+  <RouterView />
+</template>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Rubik', sans-serif;
+  background-color: #ebfbee;
+}
+</style>
